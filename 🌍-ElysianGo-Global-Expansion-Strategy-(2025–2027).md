@@ -6,8 +6,8 @@
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 Tahun | Target Travel Partner | Pertumbuhan | Negara Fokus
 -- | -- | -- | --
-2025 | 250 travel partners | — baseline | MY, SG, BN
-2026 | 1,250 travel partners | x5 | MY, SG, BN, TR, UAE
+2025 | 100 travel partners | — baseline | MY, SG, BN
+2026 | 1,000 travel partners | x5 | MY, SG, BN, TR, UAE
 2027 | 2,500 travel partners | x2 | Saudi, + full MEA expansion
 
 </div></div>
